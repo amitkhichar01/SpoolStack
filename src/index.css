@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ring-red: #EF4444;
+  --color-ring-blue: #3B82F6;
+  --color-ring-amber: #F59E0B;
+  --color-ring-silver: #E2E8F0;
+
+  --color-dark-primary: #4FDBC8;
+  --color-dark-on-primary: #003731;
+  --color-dark-primary-container: #14B8A6;
+  --color-dark-on-primary-container: #00423B;
+  --color-dark-secondary: #A0D0C6;
+  --color-dark-on-secondary: #003731;
+  --color-dark-secondary-container: #21514A;
+  --color-dark-on-secondary-container: #92C2B8;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-surface: #111318;
+  --color-dark-surface-container-low: #1A1B21;
+  --color-dark-surface-container: #1E2025;
+  --color-dark-surface-container-high: #282A2F;
+  --color-dark-surface-container-highest: #33353A;
+  --color-dark-on-surface: #E2E2E9;
+  --color-dark-on-surface-variant: #BBCAC6;
+  --color-dark-outline: #859490;
+  --color-dark-outline-variant: #3C4947;
+
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  --font-body: "Geist", sans-serif;
+  --font-label: "Geist", sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.4px;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: -0.2px;
+  --text-mono-lg: 28px;
+  --text-mono-lg--line-height: 32px;
+  --text-mono-lg--letter-spacing: -0.5px;
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 18px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.4px;
+
+  --ease-ring-lift: cubic-bezier(0.2, 0, 0, 1);
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.rod-shaft {
+  background: linear-gradient(90deg, #4B515B 0%, #9CA3AF 38%, #E5E7EB 55%, #6B7280 100%);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.35);
+}
+
+.rod-base {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 32px rgba(0, 0, 0, 0.45);
+}
+
+@keyframes hoverBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes spoolDrop {
+  0% {
+    transform: translateY(-14px) scale(1.03);
+  }
+  70% {
+    transform: translateY(2px) scale(0.99);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-3px);
+  }
+}
